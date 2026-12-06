@@ -1,1 +1,6 @@
 This is s4 file
+
+
+class {
+    // logic
+}
