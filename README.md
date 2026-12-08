@@ -1,1 +1,1 @@
-# MyStudentPortal
+# MyGitPractice
